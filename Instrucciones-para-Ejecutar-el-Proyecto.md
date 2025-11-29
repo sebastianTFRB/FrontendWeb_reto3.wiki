@@ -23,7 +23,6 @@ Antes de comenzar, asegúrate de tener instalado:
 
 * Credenciales de Supabase (URL y API Key)
 
-* API Key de OpenAI
 
 ***
 
